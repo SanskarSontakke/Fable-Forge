@@ -1,0 +1,7 @@
+{
+  "name": "Fable Forge",
+  "description": "An AI-powered creative writing assistant that analyzes images to ghostwrite atmospheric stories and narrates them with expressive speech.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
